@@ -1,5 +1,25 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1177/02783649251405291
+  title: 'Kiri-Spoon: A Kirigami Utensil for Robot-Assisted Feeding'
+  authors:
+  - Maya Keely
+  - Brandon Franco
+  - Casey Grothoff
+  - Rajat Kumar Jenamani
+  - Tapomayukh Bhattacharjee
+  - Dylan P. Losey
+  - Heramb Nemlekar
+  publisher: The International Journal of Robotics Research
+  date: '2025-12-24'
+  link: https://doi.org/hbjdj8
+  orcid: 0000-0002-6806-9704
+  plugin: sources.py
+  file: sources.yaml
+  image: images/thread_design.png
+  tags:
+  - mechanism design
+  - human interaction
 - id: doi:10.1007/s10514-025-10237-0
   title: Towards Balanced Behavior Cloning from Imbalanced Datasets
   authors:
@@ -31,26 +51,6 @@
   tags:
   - human interaction
   - robot learning
-- id: doi:10.1177/02783649251405291
-  title: 'Kiri-Spoon: A Kirigami Utensil for Robot-Assisted Feeding'
-  authors:
-  - Maya Keely
-  - Brandon Franco
-  - Casey Grothoff
-  - Rajat Kumar Jenamani
-  - Tapomayukh Bhattacharjee
-  - Dylan P. Losey
-  - Heramb Nemlekar
-  publisher: The International Journal of Robotics Research
-  date: '2025-12-24'
-  link: https://doi.org/hbjdj8
-  orcid: 0000-0002-6806-9704
-  plugin: sources.py
-  file: sources.yaml
-  image: images/thread_design.png
-  tags:
-  - mechanism design
-  - human interaction
 - id: doi:10.1007/s10514-025-10210-x
   title: 'L2D2: Robot Learning from 2D drawings'
   authors:
