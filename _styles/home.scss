@@ -1,0 +1,53 @@
+---
+---
+
+// looping research videos at the top of the front page
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 0 0 20px;
+}
+
+.video-grid video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+@media (max-width: 700px) {
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+// spacing of the video section and the overview section after it
+section:has(> .video-grid:first-child) {
+  padding-top: 0;
+  padding-bottom: 30px; // plus the 20px paragraph margin = 50px below the text
+}
+
+section:has(> .video-grid:first-child) + section {
+  padding-top: 50px;
+}
+
+section:has(> .video-grid:first-child) + section > .cols:first-child {
+  margin-top: 0;
+}
+
+// research areas and team columns: titles match the "News" heading
+.cols h3 {
+  font-size: 1.6rem;
+  font-weight: var(--regular);
+  padding-bottom: 5px;
+  border-bottom: solid 1px var(--light-gray);
+}
+
+.cols img {
+  display: block;
+  width: 75%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--rounded);
+}

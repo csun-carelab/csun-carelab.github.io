@@ -15,56 +15,32 @@ Welcome to the CARE Lab at Cal State Northridge! We develop mechanisms, interfac
 
 {% include section.html %}
 
-## Overview
+{% capture research %}
 
-{% capture text %}
+### Research Areas
 
-We explore several aspects of human-robot interaction. Broadly, our work can be catergorized into three research thrusts:
-**mechanism design**, **robot learning**, and **human modeling**.
+[![Research Areas](images/research_photo2.png)](research)
 
-{%
-  include button.html
-  link="research"
-  text="Browse our projects"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+Broadly, our current work falls into four research thrusts:
+**mechanism design**, **robot learning**, **human modeling**, and **industrial automation**.
+[Browse our projects <i class="fa-solid fa-arrow-right"></i>](research)
 
 {% endcapture %}
 
-{%
-  include feature.html
-  image="images/research_photo2.png"
-  link="research"
-  title="Our Research"
-  text=text
-%}
+{% capture team %}
 
-{% capture text %}
+### Team
 
-Our research efforts are led by self-motivated and hard-working students from the CSUN community. If you are interested in joining our research please contact the PI (email: <span style="color: tomato;">heramb.nemlekar@csun.edu</span>).
+[![Team](images/team_photo.jpg)](team)
 
-{%
-  include button.html
-  link="team"
-  text="Meet our team"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+Our research efforts are led by self-motivated CSUN students. If you are interested in joining our lab please contact the PI (email: <span style="color: tomato;">heramb.nemlekar@csun.edu</span>).
+[Meet our team <i class="fa-solid fa-arrow-right"></i>](team)
 
 {% endcapture %}
 
-{%
-  include feature.html
-  image="images/team_photo.jpg"
-  link="team"
-  title="Our Team"
-  flip=true
-  style="bare"
-  text=text
-%}
+{% include cols.html col1=research col2=team %}
+
+{% include section.html %}
 
 ## News
 - Our lab has received the Research, Scholarship and Creative Activity (RSCA) award for 2026-27.
