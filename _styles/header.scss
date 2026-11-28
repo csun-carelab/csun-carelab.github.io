@@ -3,9 +3,9 @@
 
 $logo-big: 95px;
 $logo: 35px;
-$big-padding: 70px; // vertical space above/below logo+nav on home page (was 100px)
+$big-padding: 50px; // vertical space above/below logo+nav on home page
 $big-panel-gap: 25px; // white space between page edge and the colored panel
-$big-panel-color: #f8eecba7;
+$big-panel-color: #fbf7ea; // solid equivalent of #f9f3dfa7 on white, so it looks the same in dark mode
 $collapse: 700px;
 $sticky: true;
 
@@ -139,7 +139,9 @@ header[data-big] {
   align-items: center;
   flex-direction: column;
   padding: $big-padding 20px;
-  background: #ffffff;
+  // transparent so the space around the panel follows the page's light/dark
+  // theme (the header itself is locked to light colors by header-dark: false)
+  background: transparent;
   box-shadow: none;
 
   @if $sticky {
