@@ -121,15 +121,15 @@ header[data-big] {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding: 70px 20px;
-  background: #ffffff;
+  padding: 50px 20px;
+  background: transparent;
   box-shadow: none;
   top: unset;
 }
 header[data-big].background:before {
   inset: 25px 5%;
   background-image: none;
-  background-color: rgba(248, 238, 203, 0.6549019608);
+  background-color: #fbf7ea;
   border-radius: 24px;
 }
 @media (max-width: 700px) {
