@@ -23,9 +23,9 @@
 }
 
 :root {
-  --title: "Barlow", sans-serif;
+  --title: Palatino Linotype, Palatino, Book Antiqua, serif;
   --heading: "Barlow", sans-serif;
-  --body: "Barlow", sans-serif;
+  --body: Palatino Linotype, Palatino, Book Antiqua, serif;
   --code: "Roboto Mono", monospace;
   --large: 1.2rem;
   --xl: 1.4rem;
