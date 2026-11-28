@@ -5,7 +5,7 @@ $logo-big: 95px;
 $logo: 35px;
 $big-padding: 70px; // vertical space above/below logo+nav on home page (was 100px)
 $big-panel-gap: 25px; // white space between page edge and the colored panel
-$big-panel-color: #f8eecb;
+$big-panel-color: #f8eecba7;
 $collapse: 700px;
 $sticky: true;
 
@@ -178,6 +178,7 @@ header[data-big] {
 
   .title {
     font-size: var(--xxl);
+    font-style: italic;
   }
 
   .subtitle {
