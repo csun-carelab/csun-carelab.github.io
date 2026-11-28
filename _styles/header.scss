@@ -3,7 +3,9 @@
 
 $logo-big: 95px;
 $logo: 35px;
-$big-padding: 100px;
+$big-padding: 70px; // vertical space above/below logo+nav on home page (was 100px)
+$big-panel-gap: 25px; // white space between page edge and the colored panel
+$big-panel-color: #f8eecb;
 $collapse: 700px;
 $sticky: true;
 
@@ -137,9 +139,25 @@ header[data-big] {
   align-items: center;
   flex-direction: column;
   padding: $big-padding 20px;
+  background: #ffffff;
+  box-shadow: none;
 
   @if $sticky {
     top: unset;
+  }
+
+  // rounded colored panel instead of the background image
+  &.background:before {
+    inset: $big-panel-gap 5%;
+    background-image: none;
+    background-color: $big-panel-color;
+    border-radius: 24px;
+  }
+
+  @media (max-width: $collapse) {
+    &.background:before {
+      inset: 12px 16px;
+    }
   }
 
   .home {
