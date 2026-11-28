@@ -1,9 +1,16 @@
 ---
 ---
 
-# About Us
+<div class="video-grid">
+  <video src="videos/assembly.mp4" autoplay muted loop playsinline></video>
+  <video src="videos/pecan.mp4" autoplay muted loop playsinline></video>
+  <video src="videos/tacstyle.mp4" autoplay muted loop playsinline></video>
+  <video src="videos/qd.mp4" autoplay muted loop playsinline></video>
+  <video src="videos/kirispoon.mp4" autoplay muted loop playsinline></video>
+  <video src="videos/minimed.mp4" autoplay muted loop playsinline></video>
+</div>
 
-Welcome to the CARE Lab at California State University, Northridge! We develop mechanisms, interfaces, and learning algorithms to facilitate seamless **human and robot interactions**. Our goal is to enable robots to understand humans, learn from them, and assist them in their daily lives. Our research is, by nature, interdisciplinary --- combining principles from *mechanical design*, *control theory*, and *machine learning*.
+Welcome to the CARE Lab at Cal State Northridge! We develop mechanisms, interfaces, and learning algorithms to facilitate seamless **human and robot interactions**. Our goal is to enable robots to understand humans, learn from them, and assist them in their daily lives. Our research is, by nature, interdisciplinary --- leveraging principles from *mechanical design*, *control theory*, and *machine learning*.
 
 
 {% include section.html %}

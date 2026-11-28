@@ -27,9 +27,7 @@
 
 :root {
   // font families
-  // Palatino names are left unquoted on purpose: _includes/fonts.html builds
-  // the Google Fonts link from quoted names, and Palatino is a system font
-  // (Palatino Linotype on Windows, Palatino on macOS, Book Antiqua as fallback)
+  // unquoted names are system fonts; quoted names are loaded from Google Fonts
   --title: Palatino Linotype, Palatino, Book Antiqua, serif;
   --heading: "Barlow", sans-serif;
   --body: Palatino Linotype, Palatino, Book Antiqua, serif;
