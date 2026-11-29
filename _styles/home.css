@@ -17,16 +17,26 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
-section:has(> .video-grid:first-child) {
+section:has(> .video-grid) {
   padding-top: 0;
   padding-bottom: 30px;
 }
 
-section:has(> .video-grid:first-child) + section {
+section:has(> .cols) {
   padding-top: 50px;
+  padding-bottom: 50px;
 }
 
-section:has(> .video-grid:first-child) + section > .cols:first-child {
+section:has(> .cols) > .cols {
+  margin: 0;
+}
+
+section:has(> .cols) + section {
+  padding-top: 50px;
+  padding-bottom: 30px;
+}
+
+section:has(> .cols) + section > h2:first-child {
   margin-top: 0;
 }
 
