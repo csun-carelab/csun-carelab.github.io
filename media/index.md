@@ -7,14 +7,9 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-feather-pointed" %}Media
 
-Coming soon!
+Check out videos of our research on our [YouTube channel](https://www.youtube.com/channel/UC7mrgVy9pq3WKqNoI77R1Ew).
+{:.center}
 
-{% include section.html %}
-
-{% include search-box.html %}
-
-<!-- {% include tags.html tags=site.tags %} -->
-
-{% include search-info.html %}
-
-<!-- {% include list.html data="posts" component="post-excerpt" %} -->
+<div class="media-video">
+  <iframe src="https://www.youtube.com/embed/kSyYK9N5Kds" title="TacStyle: Personalizing Tactile Robot Policies using Structured Behavior Representations" allowfullscreen></iframe>
+</div>

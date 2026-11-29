@@ -7,17 +7,8 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Publications
 
-For a complete list of our publications please visit the PI's [google scholar page](https://scholar.google.com/citations?user=S4Pgrb8AAAAJ).
-
-{% include section.html %}
-
-## Highlighted
-
-{% include citation.html lookup="Selecting Source Tasks for Transfer Learning of Human Preferences" style="rich" %}
-
-{% include section.html %}
-
-## All
+For the most recent list of our publications please visit the PI's [Google Scholar page](https://scholar.google.com/citations?user=S4Pgrb8AAAAJ).
+{:.center}
 
 {% include search-box.html %}
 
