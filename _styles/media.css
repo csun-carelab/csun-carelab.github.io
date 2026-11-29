@@ -1,0 +1,24 @@
+section:has(> .media-video) {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+section:has(> .media-video) > h1:first-child {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.media-video {
+  margin-top: 50px;
+}
+
+.media-video iframe {
+  display: block;
+  width: 75%;
+  margin: 0 auto;
+  aspect-ratio: 16/9;
+  border: none;
+  border-radius: 15px;
+}
+
+/*# sourceMappingURL=media.css.map */

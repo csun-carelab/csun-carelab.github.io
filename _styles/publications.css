@@ -1,0 +1,15 @@
+section:has(> .citation-container) {
+  padding-top: 50px;
+  padding-bottom: 30px;
+}
+
+section:has(> .citation-container) > h1:first-child {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+section:has(> .citation-container) > .search-box {
+  margin-top: 50px;
+}
+
+/*# sourceMappingURL=publications.css.map */
