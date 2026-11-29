@@ -19,7 +19,7 @@ Welcome to the CARE Lab at Cal State Northridge! We develop mechanisms, interfac
 
 ### Research Areas
 
-[![Research Areas](images/research_photo2.png)](research)
+[![Research Areas](images/research_photo.png)](research)
 
 Broadly, our current work falls into four research thrusts:
 **mechanism design**, **robot learning**, **human modeling**, and **industrial automation**.
@@ -43,6 +43,7 @@ Our research efforts are led by self-motivated CSUN students. If you are interes
 {% include section.html %}
 
 ## News
-- Our lab has received the Research, Scholarship and Creative Activity (RSCA) award for 2026-27.
-- Mahyar and Cesar were awarded 2nd place in the CSUNposium 2026 10-minute presentations.
-- MiniMed has funded our project on "General Robot Arm for Smart Packaging (GRASP)" in collaboration with [AIM lab](https://shwang45.github.io/shwang91/about) and [CSUN ARCS](https://arcs.center/).
+- **[Sep 2026]** Congrats to Matias, Kevin, Kumar, and Shelly on their paper ([TacStyle](https://arxiv.org/pdf/2606.14862)) acceptance to CoRL!
+- **[May 2026]** Our lab received the Research, Scholarship and Creative Activity (RSCA) award for 2026-27.
+- **[Apr 2026]** Mahyar and Cesar were awarded 2nd place in the CSUNposium 2026 10-minute presentations.
+- **[Mar 2026]** MiniMed funded our project on "General Robot Arm for Smart Packaging (GRASP)" in collaboration with [AIM lab](https://shwang45.github.io/shwang91/about) and [CSUN ARCS](https://arcs.center/).
