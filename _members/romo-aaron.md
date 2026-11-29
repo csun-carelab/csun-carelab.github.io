@@ -2,6 +2,9 @@
 name: Aaron Romo Jr.
 image: images/member_aaron.jpg
 role: undergrad
+group: alum
+years: 
+next-role: 
 # links:
 #   github: future-student
 ---

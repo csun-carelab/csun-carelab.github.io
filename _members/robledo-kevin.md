@@ -2,6 +2,9 @@
 name: Kevin Robledo
 image: images/Kevin Robledo Member.JPG
 role: undergrad
+group: alum
+years: 
+next-role: 
 # links:
 #   github: future-student
 ---

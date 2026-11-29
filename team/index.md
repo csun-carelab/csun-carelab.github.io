@@ -7,26 +7,42 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-We are actively looking for graduate and undergradute students to join our research group!
-Please send an email with your resume and a short description of your interests to Dr. Nemlekar at <span style="color: tomato;">heramb.nemlekar@csun.edu</span>
+Our lab is currently located in [ATEC 226](https://www.csun.edu/engineering-computer-science/college/research-centers/autodesk-technology-engagement-center). We are actively looking for graduate and undergradute students to join our research group!
+Please send an email with your resume and a short description of your interests to Prof. Nemlekar at <span style="color: tomato;">heramb.nemlekar@csun.edu</span>
 
 {% include section.html %}
 
-{% include list.html data="members" component="portrait" filter="group != 'alum'" %}
+<div class="team-row">
+{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
+</div>
+
+<div class="team-row">
+{% include list.html data="members" component="portrait" filter="role == 'grad' && group != 'alum'" %}
+</div>
+
+<div class="team-row">
+{% include list.html data="members" component="portrait" filter="role == 'undergrad' && group != 'alum'" %}
+</div>
 
 {% include section.html %}
 
 ## Alumni
 
-<ul>
-{% for member in site.members %}
-  {% if member.group == 'alum' %}
-  <li>{{ member.name }}</li>
-  {% endif %}
-{% endfor %}
-</ul>
+<table>
+  <tr><th>Name</th><th>CSUN Role</th><th>Years</th><th>Next Role</th></tr>
+  {% for member in site.members %}
+    {% if member.group == 'alum' %}
+    <tr>
+      <td>{{ member.name }}</td>
+      <td>{{ site.data.types[member.role].description }}</td>
+      <td>{{ member.years }}</td>
+      <td>{{ member.next-role }}</td>
+    </tr>
+    {% endif %}
+  {% endfor %}
+</table>
 
-{% include section.html background="images/background.jpg" dark=false %}
+{% include section.html background="images/background.webp" dark=false %}
 
 *"Scenius stands for the intelligence and the intuition of a whole cultural scene. It is the communal form of the concept of the genius." - Brian Eno*
 
@@ -40,4 +56,4 @@ Please send an email with your resume and a short description of your interests 
 
 {% endcapture %}
 
-{% include grid.html style="square" content=content %}
+{% include grid.html content=content %}

@@ -2,7 +2,6 @@
 name: Dr. Heramb Nemlekar
 image: images/member_heramb.jpg
 role: principal-investigator
-affiliation: CSUN
 aliases:
   - H. Nemlekar
 links:

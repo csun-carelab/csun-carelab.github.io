@@ -1,0 +1,80 @@
+---
+---
+
+// team page section spacing
+// intro: 50px above the title, 25px below it, 50px below the text
+section:has(+ section > .team-row) {
+  padding-top: 50px;
+  padding-bottom: 30px; // plus the 20px paragraph margin = 50px
+}
+
+section:has(+ section > .team-row) > h1:first-child {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+// member photos: 50px above and below
+section:has(> .team-row) {
+  padding-top: 30px; // plus the 20px portrait margin = 50px
+  padding-bottom: 30px;
+}
+
+// alumni: 50px above the title and below the table
+section:has(table) {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+section:has(table) > h2:first-child {
+  margin-top: 0;
+}
+
+// alumni table: full text width with 25px on each side, no lines, italic headers
+section:has(table) table {
+  width: calc(100% - 50px);
+  margin: 5px 25px 0; // plus the 20px title margin = 25px
+  table-layout: fixed; // equal-width columns
+}
+
+section:has(table) th,
+section:has(table) td {
+  border: none;
+  text-align: left;
+}
+
+section:has(table) th {
+  font-style: italic;
+}
+
+// quote: 50px above and below
+section:has(+ section > .grid) {
+  padding-top: 30px; // plus the 20px paragraph margin = 50px
+  padding-bottom: 30px;
+}
+
+// lab photos: 50px above and below
+section:has(> .grid) {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+section:has(> .grid) > .grid {
+  margin: 0;
+}
+
+// slightly smaller member photos (template default is 175px)
+.team-row .portrait {
+  width: 150px;
+}
+
+// members aligned to the left
+.team-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+// lab photos: rounded corners like the front-page videos
+section:has(> .grid) img {
+  border-radius: 15px;
+}
