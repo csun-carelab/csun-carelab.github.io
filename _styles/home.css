@@ -40,6 +40,10 @@ section:has(> .cols) + section > h2:first-child {
   margin-top: 0;
 }
 
+section:has(> .cols) + section ul {
+  list-style-type: disc;
+}
+
 .cols h3 {
   font-size: 1.6rem;
   font-weight: var(--regular);
@@ -50,8 +54,6 @@ section:has(> .cols) + section > h2:first-child {
 .cols img {
   display: block;
   width: 75%;
-  aspect-ratio: 3/2;
-  object-fit: cover;
   border-radius: var(--rounded);
 }
 
