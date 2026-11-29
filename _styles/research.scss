@@ -1,0 +1,47 @@
+---
+---
+
+// research page section spacing
+section:has(> .tags) {
+  padding-top: 50px;
+  padding-bottom: 30px; // plus the 20px button margin = 50px below the buttons
+}
+
+section:has(> .tags) > h1:first-child {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+section:has(> .card-grid) {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+section:has(> .card-grid) > h2:first-child {
+  margin-top: 0;
+}
+
+// research cards: 4 per row, 2 per row on smaller screens, 1 on phones
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card-grid .card {
+  width: auto;
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}

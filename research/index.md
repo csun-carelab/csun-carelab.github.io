@@ -17,10 +17,14 @@ Each of our projects centers on one or more of three elements: the **robot**, th
 
 ## Current
 
+<div class="card-grid">
 {% include list.html component="card" data="research" filter="group == 'current'" style="small" %}
+</div>
 
 {% include section.html %}
 
 ## Previous
 
+<div class="card-grid">
 {% include list.html component="card" data="research" filter="!group" style="small" %}
+</div>
