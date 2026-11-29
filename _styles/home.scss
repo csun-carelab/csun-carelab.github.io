@@ -22,17 +22,29 @@
   }
 }
 
-// spacing of the video section and the overview section after it
-section:has(> .video-grid:first-child) {
+// front-page section spacing
+section:has(> .video-grid) {
   padding-top: 0;
   padding-bottom: 30px; // plus the 20px paragraph margin = 50px below the text
 }
 
-section:has(> .video-grid:first-child) + section {
+// research areas and team: 50px above and below
+section:has(> .cols) {
   padding-top: 50px;
+  padding-bottom: 50px;
 }
 
-section:has(> .video-grid:first-child) + section > .cols:first-child {
+section:has(> .cols) > .cols {
+  margin: 0;
+}
+
+// news: 50px above the title and below the list
+section:has(> .cols) + section {
+  padding-top: 50px;
+  padding-bottom: 30px; // plus the 20px list margin = 50px
+}
+
+section:has(> .cols) + section > h2:first-child {
   margin-top: 0;
 }
 
